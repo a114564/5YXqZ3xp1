@@ -1,0 +1,15 @@
+id: 01a256c7-657f-7377-9ed8-492b6d9e2e59
+version: 1
+name: Template Mock
+slug: new-mock-7e999
+enableSession: true
+protocol: http
+port: 4500
+autoRestartOnChange: true
+logging:
+  level: verbose
+  showBody: true
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
