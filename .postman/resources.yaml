@@ -1,0 +1,24 @@
+# Use this workspace to collaborate
+workspace:
+  id: 7d98ba1f-9f10-4aa6-9e19-6eae44e730bd
+
+localResources:
+  specs:
+    - ./../C:/Users/a114564/Documents/5YXqZ3xp1/postman/specs/Vehicle Service
+      Spec/index.yaml
+resourceNameMappings:
+  specs:
+    - ../postman/specs/Vehicle Service Spec/index.yaml: Vehicle Service Spec
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Vehicle Service QA Testing Collection: 60757083-5b2190b5-4abe-429b-90ae-83c95b67cd94
+    ../postman/collections/Vehicle Service Collection: 60757127-06a7e6ce-346b-41a7-99aa-87501e9704a4
+  specs:
+    ../postman/specs/Vehicle Service Spec/index.yaml: 35611bac-b488-4c4f-a344-6f04495b6f91
+  environments:
+    ../postman/environments/Local – Agent Mode.environment.yaml: 60757083-156c0196-426b-45de-9f45-8d87f5e19932
+  globals:
+    ../postman/globals/workspace.globals.yaml: df96d5d3-b71a-4e92-8f26-600ff69d81cd
